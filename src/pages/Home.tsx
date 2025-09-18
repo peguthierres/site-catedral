@@ -454,7 +454,7 @@ const Home: React.FC = () => {
                   <MapPin className="h-5 w-5 sm:h-6 sm:w-6 text-blue-300 mt-1 flex-shrink-0" />
                   <div>
                     <p className="font-medium text-sm sm:text-base">Endereço</p>
-                    <p className="text-blue-100 text-sm sm:text-base">Rua da Catedral, 123<br />Centro - Cidade/UF</p>
+                    <p className="text-blue-100 text-sm sm:text-base">Rua da Cathedral, 123<br />Centro - Cidade, Estado</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-3 sm:space-x-4">
@@ -468,7 +468,7 @@ const Home: React.FC = () => {
                   <Mail className="h-5 w-5 sm:h-6 sm:w-6 text-blue-300 mt-1 flex-shrink-0" />
                   <div>
                     <p className="font-medium text-sm sm:text-base">E-mail</p>
-                    <p className="text-blue-100 text-sm sm:text-base">contato@catedralsma.org.br</p>
+                    <p className="text-blue-100 text-sm sm:text-base">contato@catedralsaomiguel.com.br</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-3 sm:space-x-4">
@@ -476,7 +476,7 @@ const Home: React.FC = () => {
                   <div>
                     <p className="font-medium text-sm sm:text-base">Horários de Missa</p>
                     <div className="text-blue-100 text-sm sm:text-base">
-                      <p>Segunda a Sexta: 7h e 19h</p>
+                      <p>Segunda a Sexta: 7h e 18h</p>
                       <p>Sábado: 19h</p>
                       <p>Domingo: 7h, 9h, 11h e 19h</p>
                     </div>

@@ -21,7 +21,7 @@ const Header: React.FC = () => {
   }
 
   return (
-    <header className="bg-gradient-to-r from-[#003e74] to-[#005aa3] shadow-lg sticky top-0 z-50">
+    <header className="bg-gradient-to-r from-[#003e74] to-[#005aa3] shadow-lg sticky top-0 z-40">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16">
           <div className="flex items-center">
@@ -68,7 +68,7 @@ const Header: React.FC = () => {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden">
+          <div className="md:hidden absolute left-0 right-0 top-16 bg-blue-800 shadow-lg">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-blue-800 rounded-lg mt-2">
               {navigation.map((item) => (
                 <Link

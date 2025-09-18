@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { supabase } from '../lib/supabase'
+import BackButton from '../components/Layout/BackButton'
 
 interface PhotoAlbum {
   id: string
@@ -120,6 +121,12 @@ const Gallery: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        {!selectedAlbum && (
+          <div className="mb-6">
+            <BackButton to="/" />
+          </div>
+        )}
+        
         {!selectedAlbum ? (
           <>
             <div className="text-center mb-12">

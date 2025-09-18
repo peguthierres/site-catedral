@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { supabase } from '../lib/supabase'
+import BackButton from '../components/Layout/BackButton'
 
 const About: React.FC = () => {
   const [aboutContent, setAboutContent] = useState('')
@@ -41,6 +42,10 @@ const About: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="mb-6">
+          <BackButton to="/" />
+        </div>
+        
         <div className="bg-white rounded-xl shadow-lg overflow-hidden">
           <div className="bg-gradient-to-r from-[#003e74] to-[#005aa3] px-6 sm:px-8 py-8">
             <h1 className="text-3xl sm:text-4xl font-bold text-white text-center">

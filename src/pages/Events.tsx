@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { Calendar, Clock, MapPin } from 'lucide-react'
 import { supabase } from '../lib/supabase'
+import BackButton from '../components/Layout/BackButton'
 
 interface Event {
   id: string
@@ -74,6 +75,10 @@ const Events: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="mb-6">
+          <BackButton to="/" />
+        </div>
+        
         <div className="text-center mb-12">
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Eventos
